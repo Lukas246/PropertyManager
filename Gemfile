@@ -9,7 +9,7 @@ gem "sqlite3", ">= 2.1"
 gem "puma", ">= 5.0"
 gem "propshaft"            # Moderní asset pipeline
 gem "bootsnap", require: false
-gem "image_processing", "~> 1.2"
+gem "image_processing", "~> 2.0"
 gem "psych", "~> 5.2"
 
 # --- FRONTEND & API ---
